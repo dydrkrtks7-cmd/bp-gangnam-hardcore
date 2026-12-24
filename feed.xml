@@ -1,34 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://gangnam-local-info.pbn-builder.xyz/2005/Atom">
 <channel>
-  <title><![CDATA[정보]]></title>
+  <title><![CDATA[공덕 공덕 풀싸롱 추천 가이드]]></title>
   <link>https://gangnam-local-info.pbn-builder.xyz</link>
-  <description><![CDATA[정보 - Gangnam hardcore 안내 관련 최신 소식 및 가이드]]></description>
-  <language>ko</language>
-  <pubDate>Wed, 10 Jun 2026 05:50:16 GMT</pubDate>
-  <lastBuildDate>Wed, 10 Jun 2026 05:50:16 GMT</lastBuildDate>
+  <description><![CDATA[공덕 풀싸롱 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+  <language>ko-KR</language>
+  <pubDate>Thu, 30 Jul 2026 07:03:40 GMT</pubDate>
+  <lastBuildDate>Thu, 30 Jul 2026 07:03:40 GMT</lastBuildDate>
   <atom:link href="https://gangnam-local-info.pbn-builder.xyz/feed.xml" rel="self" type="application/rss+xml" />
   
     <item>
-      <title><![CDATA[Gangnam hardcore 안내 vs Gangnam hardcore 안내 비교 — 어디가 더 좋을까? 비교 분석]]></title>
-      <link>https://gangnam-local-info.pbn-builder.xyz/posts/compare-002-r5fcqr.html</link>
-      <guid isPermaLink="true">https://gangnam-local-info.pbn-builder.xyz/posts/compare-002-r5fcqr.html</guid>
-      <description><![CDATA[## 포스트 DNA 9889b0fd ### Gangnam hardcore 안내 vs Gangnam hardcore 안내 비교 — 어디가 더 좋을까요? #### 첫 장면, 질문으로 시작: "알았습니다, 내 선택은?" 아, 진짜... 슬라이드 번호 7장의 내용이 언론에서 ]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[정보 해결 방법 총정리 — 전문가가 알려주는 5가지 팁]]></title>
-      <link>https://gangnam-local-info.pbn-builder.xyz/posts/guide-001-e50y4d.html</link>
-      <guid isPermaLink="true">https://gangnam-local-info.pbn-builder.xyz/posts/guide-001-e50y4d.html</guid>
-      <description><![CDATA[아, 진짜... 게임 밸런스를 결정하는 숫자들이 제대로 보이질 않는다는 건 정말 문제가 되는 거 같아. 이번엔 특히 테라포밍 마스의 비너스 확장이 어떤 변화를 가져왔는지를 분석해볼게. ### 맥락 소개 #### 주제: 테라포밍 마스의 비너스 확장과 게임 밸런스보드게임 ]]></description>
-      <pubDate>Tue, 09 Jun 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Gangnam hardcore 안내]]></title>
-      <link>https://gangnam-local-info.pbn-builder.xyz/posts/qa-001-r5fcqr.html</link>
-      <guid isPermaLink="true">https://gangnam-local-info.pbn-builder.xyz/posts/qa-001-r5fcqr.html</guid>
-      <description><![CDATA[강남 지역에서 언급되는 특정 업종인 하드코어는 일반적인 유흥 문화와는 차별화된 독특한 형태의 서비스를 제공하는 것으로 알려져 있습니다. 이곳은 주로 고객의 취향과 요구사항을 세밀하게 반영하여 맞춤형 시간을 보낼 수 있도록 설계된 공간입니다. 강남이라는 지리적 특성상 다양한 사람들이 방문하며 체계적인 시스템을 통해 운영되고 있습니다. 방문을 고려하는 분들은…]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
+      <title><![CDATA[공덕 공덕 풀싸롱 추천 가이드 - 공식 홈페이지 오픈 안내]]></title>
+      <link>https://gangnam-local-info.pbn-builder.xyz/</link>
+      <guid isPermaLink="true">https://gangnam-local-info.pbn-builder.xyz/</guid>
+      <description><![CDATA[공덕 풀싸롱 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+      <pubDate>Thu, 30 Jul 2026 07:03:40 GMT</pubDate>
     </item>
 </channel>
 </rss>

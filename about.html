@@ -1,286 +1,284 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>공덕 풀싸롱 정보 – 조건별 접근법과 표현 정리 가이드</title>
-    <meta name="description" content="공덕 풀싸롱을 이용하기 전에 반드시 알아야 할 표현과 조건별 접근법. 실제 판단 기준과 주의사항을 투명하게 공개합니다.">
-    <meta name="keywords" content="공덕 풀싸롱, 공덕풀싸롱추천, 풀싸롱가이드, 공덕유흥, 풀싸롱표현, 공덕룸, 조건별 접근법">
-    <meta name="bpaas-design-system" content="editorial-apple">
-    <meta name="bpaas-design-theme" content="kr-ledger-warm">
-    <link rel="canonical" href="https://gangnam-local-info.pbn-builder.xyz/about.html">
-    <meta property="og:title" content="공덕 풀싸롱 정보 – 조건별 접근법과 표현 정리 가이드">
-    <meta property="og:description" content="공덕 풀싸롱을 이용하기 전에 반드시 알아야 할 표현과 조건별 접근법. 실제 판단 기준과 주의사항을 투명하게 공개합니다.">
-    <style>
-        /* ===== RESET & BASE ===== */
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        html { font-size: 16px; -webkit-text-size-adjust: 100%; }
-        body { 
-            font-family: 'IBM Plex Mono', 'Spoqa Han Sans Neo', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif; 
-            background-color: #faf8f5; 
-            color: #1f1e1b; 
-            line-height: 1.8; 
-            overflow-x: hidden;
-        }
-        img { max-width: 100%; height: auto; display: block; }
-        a { color: inherit; text-decoration: none; }
-        a:hover { opacity: 0.8; }
-        ul, ol { list-style: none; padding: 0; }
-        h1, h2, h3, h4, h5, h6 { font-weight: 500; line-height: 1.3; letter-spacing: -0.01em; }
-        /* ===== FONT IMPORTS ===== */
-        @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap');
-        /* ===== CUSTOM PROPERTIES ===== */
-        :root {
-            --color-bg: #faf8f5;
-            --color-text: #1f1e1b;
-            --color-accent: #b8621a;
-            --color-muted: #6b6760;
-            --color-border: #e3ddd3;
-            --color-card: #ffffff;
-            --font-sans: 'Spoqa Han Sans Neo', 'Noto Sans KR', sans-serif;
-            --font-mono: 'IBM Plex Mono', monospace;
-            --max-width: 1120px;
-            --spacing: 2rem;
-        }
-        /* ===== LAYOUT ===== */
-        .ledger-container { 
-            max-width: var(--max-width); 
-            margin: 0 auto; 
-            padding: 0 1.5rem; 
-        }
-        /* ===== HEADER ===== */
-        .ledger-header {
-            padding: 1.5rem 0;
-            border-bottom: 1px solid var(--color-border);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-        .ledger-logo {
-            font-family: var(--font-mono);
-            font-weight: 600;
-            font-size: 1.25rem;
-            letter-spacing: -0.02em;
-            color: var(--color-text);
-        }
-        .ledger-logo span {
-            color: var(--color-accent);
-        }
-        /* ===== NAVIGATION ===== */
-        .ledger-nav {
-            display: flex;
-            gap: 2rem;
-        }
-        .ledger-nav a {
-            font-family: var(--font-mono);
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            padding-bottom: 0.25rem;
-            border-bottom: 1px solid transparent;
-            transition: border-color 0.3s;
-        }
-        .ledger-nav a:hover,
-        .ledger-nav a.active {
-            border-bottom-color: var(--color-accent);
-        }
-        /* Hamburger */
-        .ledger-nav-toggle {
-            display: none;
-        }
-        .hamburger {
-            cursor: pointer;
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-            padding: 0.5rem;
-        }
-        .hamburger span {
-            display: block;
-            width: 24px;
-            height: 2px;
-            background: var(--color-text);
-            transition: 0.3s;
-        }
-        /* ===== HERO ===== */
-        .ledger-hero {
-            padding: 4rem 0 3rem;
-        }
-        .ledger-hero h1 {
-            font-size: 2.5rem;
-            max-width: 800px;
-            font-weight: 600;
-            letter-spacing: -0.02em;
-        }
-        .ledger-hero p {
-            font-size: 1.125rem;
-            color: var(--color-muted);
-            margin-top: 1.5rem;
-            max-width: 650px;
-        }
-        /* ===== SECTION ===== */
-        .ledger-section {
-            padding: 3rem 0;
-            border-top: 1px solid var(--color-border);
-        }
-        .ledger-section:first-of-type {
-            border-top: none;
-        }
-        .ledger-section h2 {
-            font-size: 1.75rem;
-            font-weight: 500;
-            margin-bottom: 1.5rem;
-            letter-spacing: -0.01em;
-        }
-        .ledger-section h3 {
-            font-size: 1.25rem;
-            font-weight: 500;
-            margin-top: 2rem;
-            margin-bottom: 0.75rem;
-        }
-        .ledger-section p {
-            margin-bottom: 1.25rem;
-            max-width: 720px;
-        }
-        .ledger-section ul, 
-        .ledger-section ol {
-            margin-bottom: 1.25rem;
-            padding-left: 1.5rem;
-        }
-        .ledger-section li {
-            list-style: disc;
-            margin-bottom: 0.5rem;
-        }
-        /* ===== CARD ===== */
-        .ledger-card {
-            background: var(--color-card);
-            border: 1px solid var(--color-border);
-            padding: 1.5rem;
-            margin-bottom: 1.5rem;
-            border-radius: 4px;
-        }
-        .ledger-card h4 {
-            font-weight: 500;
-            margin-bottom: 0.75rem;
-        }
-        /* ===== FOOTER ===== */
-        .ledger-footer {
-            border-top: 1px solid var(--color-border);
-            padding: 2rem 0;
-            text-align: center;
-            font-size: 0.875rem;
-            color: var(--color-muted);
-        }
-        /* ===== RESPONSIVE (768) ===== */
-        @media (max-width: 768px) {
-            .ledger-header {
-                flex-wrap: wrap;
-            }
-            .ledger-nav {
-                display: none;
-                width: 100%;
-                flex-direction: column;
-                gap: 1rem;
-                padding: 1rem 0;
-            }
-            .ledger-nav-toggle {
-                display: block;
-            }
-            #nav-checkbox:checked ~ .ledger-nav {
-                display: flex;
-            }
-            .ledger-hero h1 {
-                font-size: 1.75rem;
-            }
-            .ledger-section h2 {
-                font-size: 1.5rem;
-            }
-            .ledger-container {
-                padding: 0 1rem;
-            }
-        }
-    </style>
-  <meta property="og:url" content="https://gangnam-local-info.pbn-builder.xyz/about.html">
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>공덕 풀싸롱 정보 – 조건별 접근법과 표현 정리 가이드</title>
+ <meta name="description" content="공덕 풀싸롱을 이용하기 전에 반드시 알아야 할 표현과 조건별 접근법. 실제 판단 기준과 주의사항을 투명하게 공개합니다.">
+ <meta name="keywords" content="공덕 풀싸롱, 공덕풀싸롱추천, 풀싸롱가이드, 공덕유흥, 풀싸롱표현, 공덕룸, 조건별 접근법">
+ <link rel="canonical" href="https://gangnam-local-info.pbn-builder.xyz/about.html">
+ <meta property="og:title" content="공덕 풀싸롱 정보 – 조건별 접근법과 표현 정리 가이드">
+ <meta property="og:description" content="공덕 풀싸롱을 이용하기 전에 반드시 알아야 할 표현과 조건별 접근법. 실제 판단 기준과 주의사항을 투명하게 공개합니다.">
+ <style>
+ /* ===== RESET & BASE ===== */
+ *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+ body { 
+ font-family: 'IBM Plex Mono', 'Spoqa Han Sans Neo', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif; 
+ background-color: #faf8f5; 
+ color: #1f1e1b; 
+ line-height: 1.8; 
+ overflow-x: hidden;
+ }
+ img { max-width: 100%; height: auto; display: block; }
+ a { color: inherit; text-decoration: none; }
+ a:hover { opacity: 0.8; }
+ ul, ol { list-style: none; padding: 0; }
+ h1, h2, h3, h4, h5, h6 { font-weight: 500; line-height: 1.3; letter-spacing: -0.01em; }
+ /* ===== FONT IMPORTS ===== */
+ @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+ /* ===== CUSTOM PROPERTIES ===== */
+ :root {
+ --color-bg: #faf8f5;
+ --color-text: #1f1e1b;
+ --color-accent: #b8621a;
+ --color-muted: #6b6760;
+ --color-border: #e3ddd3;
+ --color-card: #ffffff;
+ --font-sans: 'Spoqa Han Sans Neo', 'Noto Sans KR', sans-serif;
+ --font-mono: 'IBM Plex Mono', monospace;
+ --max-width: 1120px;
+ --spacing: 2rem;
+ }
+ /* ===== LAYOUT ===== */
+ .ledger-container { 
+ max-width: var(--max-width); 
+ margin: 0 auto; 
+ padding: 0 1.5rem; 
+ }
+ /* ===== HEADER ===== */
+ .ledger-header {
+ padding: 1.5rem 0;
+ border-bottom: 1px solid var(--color-border);
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ flex-wrap: wrap;
+ }
+ .ledger-logo {
+ font-family: var(--font-mono);
+ font-weight: 600;
+ font-size: 1.25rem;
+ letter-spacing: -0.02em;
+ color: var(--color-text);
+ }
+ .ledger-logo span {
+ color: var(--color-accent);
+ }
+ /* ===== NAVIGATION ===== */
+ .ledger-nav {
+ display: flex;
+ gap: 2rem;
+ }
+ .ledger-nav a {
+ font-family: var(--font-mono);
+ font-size: 0.9rem;
+ text-transform: uppercase;
+ letter-spacing: 0.05em;
+ padding-bottom: 0.25rem;
+ border-bottom: 1px solid transparent;
+ transition: border-color 0.3s;
+ }
+ .ledger-nav a:hover,
+ .ledger-nav a.active {
+ border-bottom-color: var(--color-accent);
+ }
+ /* Hamburger */
+ .ledger-nav-toggle {
+ display: none;
+ }
+ .hamburger {
+ cursor: pointer;
+ display: flex;
+ flex-direction: column;
+ gap: 4px;
+ padding: 0.5rem;
+ }
+ .hamburger span {
+ display: block;
+ width: 24px;
+ height: 2px;
+ background: var(--color-text);
+ transition: 0.3s;
+ }
+ /* ===== HERO ===== */
+ .ledger-hero {
+ padding: 4rem 0 3rem;
+ }
+ .ledger-hero h1 {
+ font-size: 2.5rem;
+ max-width: 800px;
+ font-weight: 600;
+ letter-spacing: -0.02em;
+ }
+ .ledger-hero p {
+ font-size: 1.125rem;
+ color: var(--color-muted);
+ margin-top: 1.5rem;
+ max-width: 650px;
+ }
+ /* ===== SECTION ===== */
+ .ledger-section {
+ padding: 3rem 0;
+ border-top: 1px solid var(--color-border);
+ }
+ .ledger-section:first-of-type {
+ border-top: none;
+ }
+ .ledger-section h2 {
+ font-size: 1.75rem;
+ font-weight: 500;
+ margin-bottom: 1.5rem;
+ letter-spacing: -0.01em;
+ }
+ .ledger-section h3 {
+ font-size: 1.25rem;
+ font-weight: 500;
+ margin-top: 2rem;
+ margin-bottom: 0.75rem;
+ }
+ .ledger-section p {
+ margin-bottom: 1.25rem;
+ max-width: 720px;
+ }
+ .ledger-section ul, 
+ .ledger-section ol {
+ margin-bottom: 1.25rem;
+ padding-left: 1.5rem;
+ }
+ .ledger-section li {
+ list-style: disc;
+ margin-bottom: 0.5rem;
+ }
+ /* ===== CARD ===== */
+ .ledger-card {
+ background: var(--color-card);
+ border: 1px solid var(--color-border);
+ padding: 1.5rem;
+ margin-bottom: 1.5rem;
+ border-radius: 4px;
+ }
+ .ledger-card h4 {
+ font-weight: 500;
+ margin-bottom: 0.75rem;
+ }
+ /* ===== FOOTER ===== */
+ .ledger-footer {
+ border-top: 1px solid var(--color-border);
+ padding: 2rem 0;
+ text-align: center;
+ font-size: 0.875rem;
+ color: var(--color-muted);
+ }
+ /* ===== RESPONSIVE (768) ===== */
+ @media (max-width: 768px) {
+ .ledger-header {
+ flex-wrap: wrap;
+ }
+ .ledger-nav {
+ display: none;
+ width: 100%;
+ flex-direction: column;
+ gap: 1rem;
+ padding: 1rem 0;
+ }
+ .ledger-nav-toggle {
+ display: block;
+ }
+ #nav-checkbox:checked ~ .ledger-nav {
+ display: flex;
+ }
+ .ledger-hero h1 {
+ font-size: 1.75rem;
+ }
+ .ledger-section h2 {
+ font-size: 1.5rem;
+ }
+ .ledger-container {
+ padding: 0 1rem;
+ }
+ }
+ </style>
+ <meta property="og:url" content="https://gangnam-local-info.pbn-builder.xyz/about.html">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
 </head>
 <body>
-    <div class="ledger-container">
-        <header class="ledger-header">
-            <div class="ledger-logo"><span>◈</span> 공덕 노트</div>
-            <div class="ledger-nav-toggle">
-                <input type="checkbox" id="nav-checkbox" hidden>
-                <label for="nav-checkbox" class="hamburger" aria-label="메뉴 열기">
-                    <span></span><span></span><span></span>
-                </label>
-                <nav class="ledger-nav">
-                    <a href="index.html">홈</a>
-                    <a href="info.html" class="active">정보</a>
-                    <a href="guide.html">가이드</a>
-                    <a href="terms.html">표현</a>
-                </nav>
-            </div>
-        </header>
+ <div class="ledger-container">
+ <header class="ledger-header">
+ <div class="ledger-logo"><span>◈</span> 공덕 노트</div>
+ <div class="ledger-nav-toggle">
+ <input type="checkbox" id="nav-checkbox" hidden>
+ <label for="nav-checkbox" class="hamburger" aria-label="메뉴 열기">
+ <span></span><span></span><span></span>
+ </label>
+ <nav class="ledger-nav">
+ <a href="index.html">홈</a>
+ <a href="info.html" class="active">정보</a>
+ <a href="guide.html">가이드</a>
+ <a href="terms.html">표현</a>
+ </nav>
+ </div>
+ </header>
 
-        <section class="ledger-hero">
-            <h1>정보가 입장을 결정한다<br>공덕 풀싸롱의 현실</h1>
-            <p>이 가이드는 공덕 지역 풀싸롱을 이용하려는 사람이 반드시 알아야 할 표현과 조건별 접근법을 담았다. 가감 없는 정보를 원한다면 끝까지 읽어라.</p>
-        </section>
+ <section class="ledger-hero">
+ <h1>정보가 입장을 결정한다<br>공덕 풀싸롱의 현실</h1>
+ <p>이 가이드는 공덕 지역 풀싸롱을 이용하려는 사람이 반드시 알아야 할 표현과 조건별 접근법을 담았다. 가감 없는 정보를 원한다면 끝까지 읽어라.</p>
+ </section>
 
-        <section class="ledger-section">
-            <h2>표현 정리, 왜 필수인가</h2>
-            <p>공덕 풀싸롱에서 통용되는 표현을 모르면 당신은 항상 초보로 보인다. 업주나 마담은 고객의 언어 수준을 몇 마디 만에 파악한다. '자리', '라인', '티씨', '와꾸' 같은 기본 용어조차 제대로 쓰지 못하면 좋은 조건을 제시받기 어렵다. 이는 단순한 유행어가 아니라 업계의 암묵적인 등급 기준이다.</p>
-            <p>실제로 현장에서 사용되는 표현은 지역마다, 업소마다 다를 수 있다. 공덕은 특히 마포구와 인접해 있어 유입 인원이 다양하다. 따라서 기본적인 표현에 더해 현장 분위기를 빠르게 읽는 능력이 필요하다. 이 섹션에서는 반드시 숙지해야 할 핵심 표현과 그 뉘앙스를 정리한다.</p>
-        </section>
+ <section class="ledger-section">
+ <h2>표현 정리, 왜 필수인가</h2>
+ <p>공덕 풀싸롱에서 통용되는 표현을 모르면 당신은 항상 초보로 보인다. 업주나 마담은 고객의 언어 수준을 몇 마디 만에 파악한다. '자리', '라인', '티씨', '와꾸' 같은 기본 용어조차 제대로 쓰지 못하면 좋은 조건을 제시받기 어렵다. 이는 단순한 유행어가 아니라 업계의 암묵적인 등급 기준이다.</p>
+ <p>실제로 현장에서 사용되는 표현은 지역마다, 업소마다 다를 수 있다. 공덕은 특히 마포구와 인접해 있어 유입 인원이 다양하다. 따라서 기본적인 표현에 더해 현장 분위기를 빠르게 읽는 능력이 필요하다. 이 섹션에서는 반드시 숙지해야 할 핵심 표현과 그 뉘앙스를 정리한다.</p>
+ </section>
 
-        <section class="ledger-section">
-            <h2>조건별 접근법: 인원·시간·목적</h2>
-            <p>같은 공덕 풀싸롱이라도 방문 조건에 따라 경험은 완전히 달라진다. 아래 기준을 자신의 상황에 맞게 조합하라.</p>
-            
-            <h3>인원 수에 따른 전략</h3>
-            <p>2인 방문: 대화 위주의 진중한 분위기를 원한다면 2인실을 추천한다. 단, 인원이 적으면 마담의 관심도가 낮아질 수 있다. 이때는 사전에 전화로 자리 상태를 확인하는 것이 유리하다. 4인 이상: 단체는 협상력이 높아진다. 인원이 많을수록 서비스나 조건에서 추가 혜택을 기대할 수 있다. 단, 인원이 너무 많으면 오히려 분위기가 산만해질 수 있으므로 적정 인원은 4~6인이다.</p>
-            
-            <h3>시간대별 분위기</h3>
-            <p>초저녁(오후 8시~10시): 이 시간대는 자리 선택의 폭이 넓다. 미리 예약하지 않아도 원하는 조건을 찾을 확률이 높다. 단, 초저녁은 준비 시간이 덜 된 업소도 있으므로 사전 확인이 필요하다. 심야(오전 1시 이후): 심야에는 남은 자리가 한정적이다. 대신 이미 분위기가 무르익은 상태여서 즉흥적인 만남을 선호하는 사람에게 적합하다. 다만 피로도가 높아 판단력이 흐려질 수 있으니 주의해야 한다.</p>
-            
-            <h3>목적별 선택 기준</h3>
-            <p>비즈니스: 접대나 회식 자리라면 무난한 분위기의 중상급 업소를 선택하는 것이 안전하다. 지나치게 자유분방한 업소는 오히려 역효과를 낼 수 있다. 친목: 부담 없이 술과 이야기를 즐기려면 비교적 가격대가 낮은 업소도 괜찮다. 중요한 것은 구성원 모두가 편안하게 참여할 수 있는 분위기다. 개인적인 만족: 혼자 방문하거나 특정 목표가 있다면 사전에 조건을 명확히 전달하는 것이 좋다. 모호한 태도는 불필요한 오해를 만들 수 있다.</p>
-        </section>
+ <section class="ledger-section">
+ <h2>조건별 접근법: 인원·시간·목적</h2>
+ <p>같은 공덕 풀싸롱이라도 방문 조건에 따라 경험은 완전히 달라진다. 아래 기준을 자신의 상황에 맞게 조합하라.</p>
+ 
+ <h3>인원 수에 따른 전략</h3>
+ <p>2인 방문: 대화 위주의 진중한 분위기를 원한다면 2인실을 추천한다. 단, 인원이 적으면 마담의 관심도가 낮아질 수 있다. 이때는 사전에 전화로 자리 상태를 확인하는 것이 유리하다. 4인 이상: 단체는 협상력이 높아진다. 인원이 많을수록 서비스나 조건에서 추가 혜택을 기대할 수 있다. 단, 인원이 너무 많으면 오히려 분위기가 산만해질 수 있으므로 적정 인원은 4~6인이다.</p>
+ 
+ <h3>시간대별 분위기</h3>
+ <p>초저녁(오후 8시~10시): 이 시간대는 자리 선택의 폭이 넓다. 미리 예약하지 않아도 원하는 조건을 찾을 확률이 높다. 단, 초저녁은 준비 시간이 덜 된 업소도 있으므로 사전 확인이 필요하다. 심야(오전 1시 이후): 심야에는 남은 자리가 한정적이다. 대신 이미 분위기가 무르익은 상태여서 즉흥적인 만남을 선호하는 사람에게 적합하다. 다만 피로도가 높아 판단력이 흐려질 수 있으니 주의해야 한다.</p>
+ 
+ <h3>목적별 선택 기준</h3>
+ <p>비즈니스: 접대나 회식 자리라면 무난한 분위기의 중상급 업소를 선택하는 것이 안전하다. 지나치게 자유분방한 업소는 오히려 역효과를 낼 수 있다. 친목: 부담 없이 술과 이야기를 즐기려면 비교적 가격대가 낮은 업소도 괜찮다. 중요한 것은 구성원 모두가 편안하게 참여할 수 있는 분위기다. 개인적인 만족: 혼자 방문하거나 특정 목표가 있다면 사전에 조건을 명확히 전달하는 것이 좋다. 모호한 태도는 불필요한 오해를 만들 수 있다.</p>
+ </section>
 
-        <section class="ledger-section">
-            <h2>비용, 장부를 읽는 법</h2>
-            <p>공덕 풀싸롱의 비용 구조는 생각보다 복잡하지 않다. 기본적으로 자리(입장) 비용, 티씨(테이블 차지), 그리고 추가 서비스 비용으로 나뉜다. 문제는 '포함'과 '별도'의 경계가 모호한 경우가 많다는 점이다. 예를 들어 기본 안주가 포함된 가격인지, 음료는 별도인지 반드시 확인해야 한다.</p>
-            <p>또한 인원수에 따라 1인당 비용이 달라질 수 있다. 단체 할인이 적용되는 곳도 있지만, 반대로 최소 인원을 채우지 못하면 추가 비용이 발생하기도 한다. 이런 기준은 업소마다 다르므로 전화 문의 시 '1인당 예상 비용'과 '추가 발생 항목'을 구체적으로 물어보는 것이 좋다. 현장에서 당황하지 않으려면 미리 기준을 정리해두는 것이 가장 확실한 방법이다.</p>
-        </section>
+ <section class="ledger-section">
+ <h2>비용, 장부를 읽는 법</h2>
+ <p>공덕 풀싸롱의 비용 구조는 생각보다 복잡하지 않다. 기본적으로 자리(입장) 비용, 티씨(테이블 차지), 그리고 추가 서비스 비용으로 나뉜다. 문제는 '포함'과 '별도'의 경계가 모호한 경우가 많다는 점이다. 예를 들어 기본 안주가 포함된 가격인지, 음료는 별도인지 반드시 확인해야 한다.</p>
+ <p>또한 인원수에 따라 1인당 비용이 달라질 수 있다. 단체 할인이 적용되는 곳도 있지만, 반대로 최소 인원을 채우지 못하면 추가 비용이 발생하기도 한다. 이런 기준은 업소마다 다르므로 전화 문의 시 '1인당 예상 비용'과 '추가 발생 항목'을 구체적으로 물어보는 것이 좋다. 현장에서 당황하지 않으려면 미리 기준을 정리해두는 것이 가장 확실한 방법이다.</p>
+ </section>
 
-        <section class="ledger-section">
-            <h2>초보가 자주 하는 실수</h2>
-            <div class="ledger-card">
-                <h4>1. 표현에 대한 사전 조사 없이 방문</h4>
-                <p>기본 용어조차 모르고 가면 첫인상부터 손해다. 최소 '자리', '라인', '와꾸' 정도는 숙지해야 한다.</p>
-            </div>
-            <div class="ledger-card">
-                <h4>2. 가격 확인을 건너뛰는 것</h4>
-                <p>'대략적인 금액'이라는 말에 안심하지 마라. 명확한 비용을 묻지 않으면 나중에 예상치 못한 금액을 청구받을 수 있다.</p>
-            </div>
-            <div class="ledger-card">
-                <h4>3. 인원 수를 정하지 않고 방문</h4>
-                <p>자리 배정과 비용 산정에 영향을 미치므로 최소한의 인원은 확정하고 가는 것이 유리하다.</p>
-            </div>
-            <div class="ledger-card">
-                <h4>4. 음주 후 판단</h4>
-                <p>술기운에 충동적으로 결정하지 마라. 현장에서는 냉정함을 유지하는 것이 가장 중요한 무기다.</p>
-            </div>
-            <div class="ledger-card">
-                <h4>5. 후기만 맹신하는 것</h4>
-                <p>모든 후기에는 왜곡이 있을 수 있다. 여러 정보를 교차 확인하고 자신의 기준을 세워야 한다.</p>
-            </div>
-        </section>
+ <section class="ledger-section">
+ <h2>초보가 자주 하는 실수</h2>
+ <div class="ledger-card">
+ <h4>1. 표현에 대한 사전 조사 없이 방문</h4>
+ <p>기본 용어조차 모르고 가면 첫인상부터 손해다. 최소 '자리', '라인', '와꾸' 정도는 숙지해야 한다.</p>
+ </div>
+ <div class="ledger-card">
+ <h4>2. 가격 확인을 건너뛰는 것</h4>
+ <p>'대략적인 금액'이라는 말에 안심하지 마라. 명확한 비용을 묻지 않으면 나중에 예상치 못한 금액을 청구받을 수 있다.</p>
+ </div>
+ <div class="ledger-card">
+ <h4>3. 인원 수를 정하지 않고 방문</h4>
+ <p>자리 배정과 비용 산정에 영향을 미치므로 최소한의 인원은 확정하고 가는 것이 유리하다.</p>
+ </div>
+ <div class="ledger-card">
+ <h4>4. 음주 후 판단</h4>
+ <p>술기운에 충동적으로 결정하지 마라. 현장에서는 냉정함을 유지하는 것이 가장 중요한 무기다.</p>
+ </div>
+ <div class="ledger-card">
+ <h4>5. 후기만 맹신하는 것</h4>
+ <p>모든 후기에는 왜곡이 있을 수 있다. 여러 정보를 교차 확인하고 자신의 기준을 세워야 한다.</p>
+ </div>
+ </section>
 
-        <footer class="ledger-footer">
-            <p>공덕 노트 · 2025 | 모든 정보는 참고용이며 실제 이용 시 본인의 판단이 우선되어야 합니다.</p>
-        </footer>
-    </div>
+ <footer class="ledger-footer">
+ <p>공덕 노트 · 2025 | 모든 정보는 참고용이며 실제 이용 시 본인의 판단이 우선되어야 합니다.</p>
+ </footer>
+ </div>
 </body>
 </html>
